@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ausaf Hassan | CSE (AIML) Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .tech-gradient {
+            background: radial-gradient(circle at top right, #1e293b, #020617);
+        }
+
+        .card-blur {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+
+        .skill-chip {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .skill-chip:hover {
+            transform: translateY(-2px);
+            background: #0f172a;
+            color: white;
+        }
+
+        .border-tech {
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/70 backdrop-blur-lg z-50 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold tracking-tighter text-slate-900 uppercase">AH.</span>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">Objective</a>
+                <a href="#education" class="hover:text-blue-600 transition">Education</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <a href="mailto:ausat.kh.15@gmail.com" class="bg-slate-900 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-blue-700 transition">Get In Touch</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-24 tech-gradient text-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-64 h-64 bg-blue-500 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-indigo-500 rounded-full blur-[150px]"></div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center gap-16">
+            <div class="flex-1 text-center md:text-left">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-400 text-xs font-bold uppercase tracking-widest mb-6">
+                    Aspiring Software Developer
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">Ausaf Hassan</h1>
+                <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl leading-relaxed">
+                    Bachelor in Computer Science with a specialization in <span class="text-white font-semibold">Artificial Intelligence & Machine Learning</span>. Focused on building the next generation of intelligent software.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-6">
+                    <a href="https://github.com/Ausaf" class="flex items-center gap-2 text-slate-300 hover:text-white transition">
+                        <i class="fa-brands fa-github text-xl"></i> <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/Ausaf" class="flex items-center gap-2 text-slate-300 hover:text-white transition">
+                        <i class="fa-brands fa-linkedin text-xl"></i> <span>LinkedIn</span>
+                    </a>
+                    <div class="flex items-center gap-2 text-slate-300">
+                        <i class="fa-solid fa-phone text-blue-400"></i> <span>+91 9353768200</span>
+                    </div>
+                </div>
+            </div>
+            <div class="w-64 h-64 md:w-80 md:h-80 bg-slate-800 rounded-3xl rotate-3 border border-slate-700 flex items-center justify-center shadow-2xl overflow-hidden">
+                <!-- Profile Image Placeholder with AI theme -->
+                <i class="fa-solid fa-microchip text-8xl text-blue-500/50"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 -mt-12 mb-24 relative z-20">
+        
+        <div class="grid md:grid-cols-12 gap-8">
+            <!-- Left Column: Bio & Experience -->
+            <div class="md:col-span-8 space-y-8">
+                
+                <!-- Career Objective -->
+                <section id="about" class="bg-white rounded-3xl p-8 md:p-10 shadow-xl border border-slate-100">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-4">The Mission</h2>
+                    <h3 class="text-2xl font-bold mb-6">Career Objective</h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        To build a career in software development and artificial intelligence by leveraging my academic background in Computer Science and Engineering (AIML), basic knowledge of C programming, and strong interest in emerging technologies, while gaining practical experience and professional skills.
+                    </p>
+                </section>
+
+                <!-- Education -->
+                <section id="education" class="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-slate-100">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-4">Academic Background</h2>
+                    <h3 class="text-2xl font-bold mb-8">Education History</h3>
+                    <div class="space-y-10">
+                        <div class="relative pl-8 border-tech">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 bg-blue-600 rounded-full ring-4 ring-white"></div>
+                            <h4 class="font-bold text-xl text-slate-900">B.Tech in CSE (AIML)</h4>
+                            <p class="text-blue-600 font-medium mb-2">ST ALOYSIUS UNIVERSITY</p>
+                            <p class="text-slate-500 text-sm">Focusing on Deep Learning, Machine Learning Algorithms, and Computer Science fundamentals.</p>
+                        </div>
+                        <div class="relative pl-8 border-tech">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 bg-slate-200 rounded-full ring-4 ring-white"></div>
+                            <h4 class="font-bold text-xl text-slate-900">12th PCMS</h4>
+                            <p class="text-slate-600 font-medium">ST ALOYSIUS PU UNIVERSITY</p>
+                            <p class="text-slate-500 text-sm">Physics, Chemistry, Mathematics, and Statistics foundation.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Skills & Contact -->
+            <div class="md:col-span-4 space-y-8">
+                
+                <!-- Technical Skills -->
+                <section id="skills" class="bg-slate-900 text-white rounded-3xl p-8 shadow-xl">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-6">Technologies</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm font-bold">C Programming</span>
+                                <span class="text-xs text-slate-400">Beginner</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-slate-800 rounded-full">
+                                <div class="h-full bg-blue-500 w-[35%] rounded-full"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm font-bold">AI & Machine Learning</span>
+                                <span class="text-xs text-slate-400">Academic Focus</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-slate-800 rounded-full">
+                                <div class="h-full bg-indigo-500 w-[60%] rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Soft Skills -->
+                <section class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-6">Cognitive Skills</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-chip px-4 py-2 bg-slate-50 rounded-xl text-xs font-bold text-slate-700">Visual Imagination</span>
+                        <span class="skill-chip px-4 py-2 bg-slate-50 rounded-xl text-xs font-bold text-slate-700">Creative Thinking</span>
+                        <span class="skill-chip px-4 py-2 bg-slate-50 rounded-xl text-xs font-bold text-slate-700">Problem Solving</span>
+                        <span class="skill-chip px-4 py-2 bg-slate-50 rounded-xl text-xs font-bold text-slate-700">Adaptability</span>
+                        <span class="skill-chip px-4 py-2 bg-slate-50 rounded-xl text-xs font-bold text-slate-700">Critical Thinking</span>
+                    </div>
+                </section>
+
+                <!-- Quick Contact Card -->
+                <section id="contact" class="bg-blue-600 rounded-3xl p-8 text-white shadow-lg shadow-blue-200">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-blue-100 mb-6">Open for Opportunities</h2>
+                    <div class="space-y-4">
+                        <a href="mailto:ausat.kh.15@gmail.com" class="flex items-center gap-4 hover:translate-x-2 transition-transform">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-blue-200 uppercase font-bold">Email</p>
+                                <p class="text-sm font-semibold">ausat.kh.15@gmail.com</p>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                                <i class="fa-solid fa-location-arrow"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-blue-200 uppercase font-bold">Base</p>
+                                <p class="text-sm font-semibold">India</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-16 bg-white border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <span class="text-2xl font-black tracking-tighter">AH.</span>
+                <p class="text-slate-400 text-sm mt-2">Driven by data, defined by code.</p>
+            </div>
+            <p class="text-slate-400 text-xs">© 2026 Ausaf Hassan. Personal Portfolio.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Animation Logic
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    entry.target.style.opacity = 1;
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = 0;
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
